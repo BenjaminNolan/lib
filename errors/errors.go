@@ -5,7 +5,7 @@ import (
 )
 
 // ensure Error always implements the error interface
-var _ error = (*Error)(nil)
+var _ error = Error("")
 
 // ErrorSlice is used to detect errors which have been through errors.Join()
 type ErrorSlice interface {
